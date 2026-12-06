@@ -11,3 +11,5 @@ The "deploy" here only prints the commit it would ship. Nothing is deployed anyw
 Test 1: a push straight to main.
 
 Test 3: a pull request merged while it is held.
+
+Test 4: a pull request merged after it passed.
