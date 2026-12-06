@@ -1,0 +1,23 @@
+# Deploys to the `production` environment on every push to main, or by hand from any branch.
+# The environment's protection rule asks Verified first; the job runs only once it's approved.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Deploy
+        run: echo "Would deploy ${GITHUB_SHA} from ${GITHUB_REF} to production."
