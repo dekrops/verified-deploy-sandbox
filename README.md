@@ -7,3 +7,5 @@ A public sandbox for trying Verified's deploy gate (preview): before a workflow 
 - only from the default branch.
 
 The "deploy" here only prints the commit it would ship. Nothing is deployed anywhere.
+
+Test 1: a push straight to main.
