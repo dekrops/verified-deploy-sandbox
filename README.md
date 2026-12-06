@@ -9,3 +9,5 @@ A public sandbox for trying Verified's deploy gate (preview): before a workflow 
 The "deploy" here only prints the commit it would ship. Nothing is deployed anywhere.
 
 Test 1: a push straight to main.
+
+Test 2: a deploy from another branch.
